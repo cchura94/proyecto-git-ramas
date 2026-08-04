@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Características</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col">
+
+  <!-- NAV BAR -->
+  <nav class="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center gap-3">
+          <a href="index.html" class="flex items-center gap-2 group">
+            <div class="w-9 h-9 rounded-xl bg-indigo-600 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-indigo-600/30 group-hover:bg-indigo-500 transition-colors">
+              App
+            </div>
+            <span class="text-lg font-bold tracking-tight text-white group-hover:text-indigo-400 transition-colors">
+              BrandLogo
+            </span>
+          </a>
+        </div>
+
+        <div class="hidden md:flex items-center space-x-1">
+          <a href="index.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800/50 transition-colors">
+            Inicio
+          </a>
+          <a href="servicios.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800/50 transition-colors">
+            Servicios
+          </a>
+          <a href="caracteristicas.html" class="px-3 py-2 rounded-lg text-sm font-medium text-white bg-slate-800/80 hover:bg-slate-800 transition-colors">
+            Características
+          </a>
+          <a href="contacto.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800/50 transition-colors">
+            Contacto
+          </a>
+        </div>
+
+        <div class="hidden md:flex items-center gap-3">
+          <a href="login.html" class="px-4 py-2 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            Iniciar Sesión
+          </a>
+          <a href="login.html" class="px-4 py-2 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-700 rounded-xl shadow-md shadow-indigo-600/20 transition-all duration-200">
+            Registrarse
+          </a>
+        </div>
+
+        <div class="flex md:hidden">
+          <button id="mobile-menu-button" type="button" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 focus:outline-none">
+            <svg id="hamburger-icon" class="w-6 h-6 block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-b border-slate-800 bg-slate-900/95 px-4 pt-2 pb-6 space-y-3">
+      <a href="index.html" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800/50">Inicio</a>
+      <a href="servicios.html" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800/50">Servicios</a>
+      <a href="caracteristicas.html" class="block px-3 py-2 rounded-lg text-base font-medium text-white bg-slate-800">Características</a>
+      <a href="contacto.html" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800/50">Contacto</a>
+      <div class="pt-4 border-t border-slate-800 flex flex-col gap-2">
+        <a href="login.html" class="w-full text-center py-2.5 px-4 text-sm font-medium text-slate-200 bg-slate-800/60 rounded-xl">Iniciar Sesión</a>
+        <a href="login.html" class="w-full text-center py-2.5 px-4 text-sm font-medium text-white bg-indigo-600 rounded-xl">Registrarse</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO: CARACTERÍSTICAS -->
+  <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">¿Por qué elegirnos?</h1>
+      <p class="text-slate-400 text-lg">Diseñado pensando en el rendimiento, la experiencia de usuario y la mantenibilidad del código.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div class="flex gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-800">
+        <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-indigo-600/20 text-indigo-400 flex items-center justify-center font-bold">1</div>
+        <div>
+          <h3 class="text-lg font-bold text-white mb-1">Diseño Responsivo Primero</h3>
+          <p class="text-slate-400 text-sm">Adaptado fluidamente para pantallas móviles, tablets y escritorios de alta resolución sin romper el diseño.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-800">
+        <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-indigo-600/20 text-indigo-400 flex items-center justify-center font-bold">2</div>
+        <div>
+          <h3 class="text-lg font-bold text-white mb-1">Carga Ultra Rápida</h3>
+          <p class="text-slate-400 text-sm">Estructura HTML limpia optimizada para buscadores (SEO) y tiempos de respuesta mínimos.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-800">
+        <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-indigo-600/20 text-indigo-400 flex items-center justify-center font-bold">3</div>
+        <div>
+          <h3 class="text-lg font-bold text-white mb-1">Componentes Reutilizables</h3>
+          <p class="text-slate-400 text-sm">Construido con Tailwind CSS modular para facilitar cambios de tema o adición de vistas.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-800">
+        <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-indigo-600/20 text-indigo-400 flex items-center justify-center font-bold">4</div>
+        <div>
+          <h3 class="text-lg font-bold text-white mb-1">Arquitectura Lista para Backend</h3>
+          <p class="text-slate-400 text-sm">Formularios y rutas estructurados para integrarse fácilmente con Node, PHP, Python u otras APIs.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const menuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const hamburgerIcon = document.getElementById('hamburger-icon');
+    const closeIcon = document.getElementById('close-icon');
+
+    menuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      hamburgerIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
